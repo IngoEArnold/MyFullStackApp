@@ -12,6 +12,7 @@ public class UserController {
 
     @GetMapping("/api/users")
     public String getAllUsers() {
-        return "Hallo vom User-Service aus dem Docker Container!";
+        String text = "Hallo vom User-Service aus dem Docker Container!";
+        return text;
     }
 }
